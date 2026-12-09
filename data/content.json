@@ -83,6 +83,13 @@
       "date": "March 4th",
       "time": "7:00pm",
       "notes": ""
+    },
+    {
+      "title": "Michael Rodenkirch Trio",
+      "location": "",
+      "date": "",
+      "time": "",
+      "notes": ""
     }
   ],
   "videos": [
@@ -115,5 +122,5 @@
       "title": "Chuck Israels 90th Birthday Celebration | Live at The 1905"
     }
   ],
-  "timestamp": "2026-12-09T21:26:31.342Z"
+  "timestamp": "2026-12-09T21:26:42.341Z"
 }
