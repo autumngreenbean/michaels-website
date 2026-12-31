@@ -62,20 +62,6 @@
       "date": "December 30th",
       "time": "8:00pm",
       "notes": ""
-    },
-    {
-      "title": "Chuck Israels Jazz Orchestra",
-      "location": "Jack London",
-      "date": "February 4th",
-      "time": "7:00pm",
-      "notes": ""
-    },
-    {
-      "title": "Chuck Israels Jazz Orchestra",
-      "location": "Jack London",
-      "date": "March 4th",
-      "time": "7:00pm",
-      "notes": ""
     }
   ],
   "videos": [
@@ -108,5 +94,5 @@
       "title": "Chuck Israels 90th Birthday Celebration | Live at The 1905"
     }
   ],
-  "timestamp": "2026-12-31T00:29:24.520Z"
+  "timestamp": "2026-12-31T00:29:29.925Z"
 }
